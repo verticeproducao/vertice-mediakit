@@ -330,3 +330,1357 @@
       margin-bottom: 4px;
     }
 
+    .pillar-card strong {
+      font-size: 0.86rem;
+      color: var(--ink);
+      line-height: 1.35;
+      display: block;
+    }
+
+    .creator-photos {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 12px;
+    }
+
+    .creator-main-photo {
+      grid-row: span 2;
+      aspect-ratio: 3 / 4;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .creator-main-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .creator-caption-badge {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(15, 15, 17, 0.88);
+      border: 1px solid rgba(226, 180, 104, 0.35);
+      color: var(--ink);
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    .creator-caption-badge small {
+      display: block;
+      font-size: 0.62rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .creator-caption-badge strong {
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .creator-side-photo {
+      aspect-ratio: 4 / 3;
+      background: var(--bg-surface);
+      border: 1px dashed rgba(243, 243, 240, 0.25);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    .creator-side-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* TERRITÓRIO */
+    .territory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+    }
+
+    .territory-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .territory-media {
+      aspect-ratio: 4 / 5;
+      background: #141417;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--border-subtle);
+      overflow: hidden;
+    }
+
+    .territory-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .territory-body {
+      padding: 16px;
+    }
+
+    .territory-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .territory-body p {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* TABLES */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      margin-bottom: 28px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.89rem;
+    }
+
+    thead th {
+      padding: 15px 18px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    thead th.highlight-col {
+      background: var(--accent);
+      color: #0F0F11;
+    }
+
+    tbody td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--ink-muted);
+      vertical-align: top;
+    }
+
+    tbody td:first-child {
+      font-weight: 600;
+      color: var(--ink);
+      width: 22%;
+    }
+
+    tbody td.highlight-col {
+      background: rgba(226, 180, 104, 0.08);
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* GRIDS */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .grid-5 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .card h3, .card h4 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .badge-role {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--accent-soft);
+      border: 1px solid rgba(226, 180, 104, 0.28);
+      padding: 4px 10px;
+      border-radius: 999px;
+      color: var(--accent);
+    }
+
+    .quote-box {
+      margin-top: 26px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 22px 26px;
+    }
+
+    .quote-box p {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.42rem;
+      line-height: 1.35;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .quote-box span {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .checklist {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .checklist li {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      display: flex;
+      gap: 8px;
+    }
+
+    .checklist li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* CASES */
+    .case-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .case-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    .case-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 18px;
+    }
+
+    .case-top h3 {
+      color: var(--accent);
+      font-size: 1.35rem;
+    }
+
+    .case-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: var(--accent-soft);
+      border: 1px solid rgba(226, 180, 104, 0.3);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .case-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .meta-box {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .meta-box small {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .meta-box strong {
+      font-size: 0.85rem;
+      color: var(--ink);
+    }
+
+    .case-body-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .tabs-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #0F0F11;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .copy-panel {
+      display: none;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+
+    .copy-panel.active {
+      display: block;
+    }
+
+    .media-drop-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .media-drop-grid-6 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .media-slot {
+      aspect-ratio: 1 / 1;
+      background: var(--bg-primary);
+      border: 1px dashed rgba(243, 243, 240, 0.25);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      overflow: hidden;
+    }
+
+    .media-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .vertice-note {
+      margin-top: 16px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .vertice-note strong {
+      color: var(--accent);
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    /* CTA FOOTER */
+    .cta-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 48px 32px;
+      text-align: center;
+    }
+
+    .cta-logo-img {
+      height: 96px;
+      width: auto;
+      object-fit: contain;
+      margin-bottom: 18px;
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.55rem, 3.4vw, 2.3rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .cta-box p {
+      color: var(--ink-muted);
+      max-width: 580px;
+      margin: 0 auto 28px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    footer {
+      padding: 32px 0;
+      text-align: center;
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 820px) {
+      .nav-links {
+        display: none;
+      }
+      .creator-grid,
+      .creator-photos,
+      .case-body-grid {
+        grid-template-columns: 1fr;
+      }
+      .creator-pillars {
+        grid-template-columns: 1fr;
+      }
+      .creator-main-photo {
+        grid-row: auto;
+      }
+      .media-drop-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img
+          src="Logo%20Minimalista%20V%C3%A9rtice%20Produ%C3%A7%C3%A3o.png"
+          alt="Logo Vértice Produção"
+          class="brand-logo-img"
+          onerror="this.style.display='none'"
+        />
+        <span class="brand-text">
+          <span class="brand-name">VÉRTICE</span>
+          <span class="brand-sub">Produção</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="#a-criadora">A criadora</a>
+        <a href="#territorio">Território</a>
+        <a href="#inovacao">A inovação</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#entregas">Foto & vídeo</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#cases">Espaços</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#contato" class="btn-sm">Contato</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="concept-pill">Vértice · Wellness Media Kit 2026 · Imagem. Movimento. Identidade.</div>
+        <div class="hero-creator-name">Camila Sousa</div>
+        <h1>Movimento que inspira. Imagens que conectam.</h1>
+        <p class="slogan-quote">“Onde ideias encontram direção.”</p>
+        <p class="lead">
+          Criadora audiovisual à frente da Vértice Produção. Vive a cultura que registra e criou um jeito novo de levar foto e vídeo profissional a eventos de wellness, recovery, treino, luta e lifestyle.
+        </p>
+
+        <div class="specialty-tags">
+          <span class="specialty-tag">Fotografia Esportiva</span>
+          <span class="specialty-tag">Vídeo Espontâneo & Sob Demanda</span>
+          <span class="specialty-tag">Lifestyle</span>
+          <span class="specialty-tag">Branded Content</span>
+          <span class="specialty-tag">Reconhecimento Facial</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/5512992318774?text=Oi%20Camila!%20Vi%20o%20media%20kit%20da%20V%C3%A9rtice%20Produ%C3%A7%C3%A3o%20e%20queria%20conversar." target="_blank" class="btn-primary">
+            Falar no WhatsApp
+          </a>
+          <a href="#a-criadora" class="btn-secondary">Conhecer a criadora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- A CRIADORA -->
+    <section id="a-criadora">
+      <div class="container">
+        <div class="section-label">Quem está por trás</div>
+        <h2 class="section-title">Uma criadora que <span class="serif-italic">vive</span> o que retrata.</h2>
+        <p class="section-desc" style="margin-bottom:24px;">
+          Não é só registrar. <span class="serif-italic">É fazer sentir.</span>
+        </p>
+
+        <div class="creator-grid">
+          <div class="creator-copy">
+            <p>
+              A Camila treina no box, entra no gelo, sobe no tatame, corre no parque e vive a praia. Não é uma fotógrafa que chega de fora: ela faz parte da comunidade que fotografa, e é isso que deixa as imagens dela naturais, próximas e verdadeiras.
+            </p>
+            <p>
+              Carisma, presença de câmera, sorriso e autenticidade a serviço de narrativas relevantes, <strong>nunca no lugar da capacidade técnica</strong>. Sensibilidade estética, energia positiva e um olhar atento às pessoas.
+            </p>
+
+            <div class="creator-pillars">
+              <div class="pillar-card">
+                <small>Estilo de vida</small>
+                <strong>Treino, recovery, luta e praia no dia a dia</strong>
+              </div>
+              <div class="pillar-card">
+                <small>Olhar</small>
+                <strong>Estético, humano e espontâneo</strong>
+              </div>
+              <div class="pillar-card">
+                <small>Escolha</small>
+                <strong>Empreender com um modelo próprio</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="creator-photos">
+            <div class="creator-main-photo">
+              <img
+                src="camila-criadora.jpg"
+                alt="Camila Sousa — Vértice Produção"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <span style="display:none;">Subir foto da Camila no GitHub como <strong>camila-criadora.jpg</strong></span>
+              <div class="creator-caption-badge">
+                <small>A Criadora</small>
+                <strong>Camila Sousa</strong>
+              </div>
+            </div>
+
+            <div class="creator-side-photo">
+              <img
+                src="camila-2.jpg"
+                alt="Camila em ação — lifestyle e comunidade"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <span style="display:none;">+ foto 2 (camila-2.jpg)</span>
+            </div>
+
+            <div class="creator-side-photo">
+              <img
+                src="camila-3.jpg"
+                alt="Camila em ação — treino e wellness"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <span style="display:none;">+ foto 3 (camila-3.jpg)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TERRITÓRIO / POSICIONAMENTO -->
+    <section id="territorio">
+      <div class="container">
+        <div class="section-label">Posicionamento</div>
+        <h2 class="section-title">Wellness é um <span class="serif-italic">universo.</span></h2>
+        <p class="section-desc">
+          Saúde, movimento, performance, recuperação e convivência, vistos pela lente de quem vive essa cultura. A Vértice capta o que marcas e atletas querem guardar: identidade, movimento e emoção real.
+        </p>
+
+        <div class="territory-grid">
+          <div class="territory-card">
+            <div class="territory-media">
+              <img src="blacksheep1.PNG" alt="Performance e Crosslift BlackSheep" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <span style="display:none;">Adicionar foto de Performance / HYROX</span>
+            </div>
+            <div class="territory-body">
+              <div class="territory-tag">Performance</div>
+              <p>CrossFit, HYROX, força, funcional</p>
+            </div>
+          </div>
+
+          <div class="territory-card">
+            <div class="territory-media">
+              <span>Adicionar foto de Combate</span>
+            </div>
+            <div class="territory-body">
+              <div class="territory-tag">Combate</div>
+              <p>Jiu-jitsu, disciplina, superação</p>
+            </div>
+          </div>
+
+          <div class="territory-card">
+            <div class="territory-media">
+              <img src="kontrast.jpg" alt="Recovery na Kontrast" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <span style="display:none;">Adicionar foto de Recovery</span>
+            </div>
+            <div class="territory-body">
+              <div class="territory-tag">Recovery</div>
+              <p>Sauna, gelo, respiração, descanso</p>
+            </div>
+          </div>
+
+          <div class="territory-card">
+            <div class="territory-media">
+              <span>Adicionar foto de Wellness</span>
+            </div>
+            <div class="territory-body">
+              <div class="territory-tag">Wellness</div>
+              <p>Yoga, pilates, meditação, comunidade</p>
+            </div>
+          </div>
+
+          <div class="territory-card">
+            <div class="territory-media">
+              <span>Adicionar foto de Lifestyle</span>
+            </div>
+            <div class="territory-body">
+              <div class="territory-tag">Lifestyle</div>
+              <p>Praia, corrida, viagens, encontros</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A ESCOLHA DA VÉRTICE / INOVAÇÃO -->
+    <section id="inovacao">
+      <div class="container">
+        <div class="section-label">A Escolha da Vértice</div>
+        <h2 class="section-title">Ela não esperou ser contratada. <span class="serif-italic">Criou o próprio modelo.</span></h2>
+        <p class="section-desc">
+          O mercado de foto e vídeo para wellness funciona quase sempre do mesmo jeito: alguém contrata uma diária, as fotos vão para o perfil da marca e o participante, que é o protagonista, fica sem o próprio registro. A Vértice inverte essa lógica: produz primeiro, organiza para entrega e permite que cada pessoa encontre e guarde o próprio momento, em foto e em vídeo.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Critério</th>
+                <th>Modelo Tradicional</th>
+                <th class="highlight-col">Modelo Vértice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Quem paga</td>
+                <td>O organizador, sempre, com custo fixo de diária</td>
+                <td class="highlight-col">Quem quer o conteúdo. A cobertura pode sair sem custo para o organizador</td>
+              </tr>
+              <tr>
+                <td>Quem recebe o conteúdo</td>
+                <td>Só a marca ou o evento</td>
+                <td class="highlight-col">Cada participante, que encontra as próprias fotos e vídeos por selfie</td>
+              </tr>
+              <tr>
+                <td>Vídeo</td>
+                <td>Um vídeo institucional, editado dias depois</td>
+                <td class="highlight-col">Vídeos espontâneos de cada momento e vídeos sob demanda, pedidos pelo participante</td>
+              </tr>
+              <tr>
+                <td>Busca</td>
+                <td>Rolar centenas de fotos num drive</td>
+                <td class="highlight-col">Reconhecimento facial: só aparece o que é seu</td>
+              </tr>
+              <tr>
+                <td>Receita</td>
+                <td>Pontual, um evento por vez</td>
+                <td class="highlight-col">Duas frentes: contratos com marcas (B2B) e vendas aos participantes (B2C)</td>
+              </tr>
+              <tr>
+                <td>Alcance da marca</td>
+                <td>Restrito ao perfil da marca</td>
+                <td class="highlight-col">Multiplicado: cada participante publica o próprio conteúdo nas redes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-num">01</div>
+            <h3>PRODUZIR PRIMEIRO</h3>
+            <p>A câmera vira parte da experiência do evento. Ninguém é abordado e ninguém é pressionado a comprar: a venda acontece quando a pessoa revive o melhor momento dela e decide guardar.</p>
+          </div>
+          <div class="card">
+            <div class="card-num">02</div>
+            <h3>VÍDEO SOB DEMANDA</h3>
+            <p>O diferencial que poucos oferecem: o participante pode pedir a gravação do momento que mais importa, como um PR, uma luta, uma graduação ou um depoimento, com qualidade profissional e formato pronto para Reels.</p>
+          </div>
+          <div class="card">
+            <div class="card-num">03</div>
+            <h3>TECNOLOGIA A FAVOR</h3>
+            <p>Galeria com prévias protegidas, busca por reconhecimento facial e checkout online. Um modelo inspirado nas maiores plataformas de foto esportiva do país, aplicado ao universo wellness.</p>
+          </div>
+        </div>
+
+        <div class="quote-box">
+          <p>“Em vez de vender uma diária, a Vértice entrega a cada pessoa o melhor registro do próprio movimento, e transforma comunidade em receita.”</p>
+          <span>Vértice Produção · Media Kit 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona">
+      <div class="container">
+        <div class="section-label">Modelo Escalável</div>
+        <h2 class="section-title">Capta. Publica. <span class="serif-italic">Vende.</span></h2>
+        <p class="section-desc">
+          Fotógrafos e videomakers profissionais cobrem o evento inteiro. Todo o material vai para uma plataforma especializada em fotos e vídeos de esporte e eventos, onde cada participante encontra o próprio conteúdo por reconhecimento facial e compra só o que quiser.
+        </p>
+
+        <div class="grid-5">
+          <div class="card">
+            <div class="card-num">01</div>
+            <h4>Captura</h4>
+            <p>Fotos e vídeos do evento inteiro: chegada, atividades, momentos de comunidade, pódio ou encerramento.</p>
+            <span class="badge-role">Equipe Vértice</span>
+          </div>
+          <div class="card">
+            <div class="card-num">02</div>
+            <h4>Upload</h4>
+            <p>O material é publicado como um “evento” na plataforma (ex.: “Recovery Day – 15/11 – Manhã”), muitas vezes no mesmo dia.</p>
+            <span class="badge-role">Equipe → Plataforma</span>
+          </div>
+          <div class="card">
+            <div class="card-num">03</div>
+            <h4>Busca</h4>
+            <p>O participante tira uma selfie ou envia uma foto da galeria, e o reconhecimento facial mostra só o conteúdo em que ele aparece.</p>
+            <span class="badge-role">Participante</span>
+          </div>
+          <div class="card">
+            <div class="card-num">04</div>
+            <h4>Compra</h4>
+            <p>Escolhe as fotos e os vídeos, paga online e baixa em alta resolução.</p>
+            <span class="badge-role">Participante</span>
+          </div>
+          <div class="card">
+            <div class="card-num">05</div>
+            <h4>Repasse</h4>
+            <p>A plataforma fica com uma comissão e repassa o resto à equipe de cobertura (e, se combinado, ao organizador).</p>
+            <span class="badge-role">Plataforma</span>
+          </div>
+        </div>
+
+        <div class="quote-box">
+          <p>“Na operação, a mensagem é simples: ‘As fotos e vídeos estarão disponíveis na galeria a partir do dia X. Acesse o link ou o QR Code e encontre seu momento.’” <span style="font-family:'Inter',sans-serif;font-size:0.95rem;text-transform:none;letter-spacing:0;">O tráfego vem do QR no espaço, dos Stories do parceiro, da comunidade de WhatsApp autorizada e do Instagram da Vértice.</span></p>
+          <span>Fluxo Operacional · Vértice Produção</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOTO & VÍDEO -->
+    <section id="entregas">
+      <div class="container">
+        <div class="section-label">Duas Entregas</div>
+        <h2 class="section-title">Fotos para guardar. <span class="serif-italic">Vídeos para viver de novo.</span></h2>
+        <p class="section-desc">
+          As fotos cobrem o evento inteiro. Os vídeos podem ser espontâneos, gravados ao longo do evento, ou solicitados, quando o participante pede a gravação de um momento específico.
+        </p>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="badge-role" style="margin-top:0;margin-bottom:12px;">Fotos</span>
+            <h3>Cobertura completa</h3>
+            <p>Sequências de ação, retratos de atletas e comunidade, rituais de recovery e cenas espontâneas de lifestyle.</p>
+            <ul class="checklist">
+              <li>Fotos seriadas dos momentos decisivos</li>
+              <li>Retratos individuais e de grupo</li>
+              <li>Ambiente, marca e ativações</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="badge-role" style="margin-top:0;margin-bottom:12px;">Vídeo Espontâneo</span>
+            <h3>Momentos reais</h3>
+            <p>Gravado livremente durante o evento. O participante encontra o vídeo pela busca facial.</p>
+            <ul class="checklist">
+              <li>Trechos de treino e desafios</li>
+              <li>A entrada no banho de gelo</li>
+              <li>Uma finalização na luta</li>
+              <li>Interações da comunidade</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="badge-role" style="margin-top:0;margin-bottom:12px;">Vídeo Solicitado · Premium</span>
+            <h3>O seu momento</h3>
+            <p>O participante pede a gravação na hora ou com agendamento antecipado. Um serviço sob demanda que vira produto premium dentro do evento.</p>
+            <ul class="checklist">
+              <li>Execução de um movimento ou PR</li>
+              <li>Luta completa ou graduação de faixa</li>
+              <li>Depoimento</li>
+              <li>Vídeo em formato para Reels/TikTok</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COBERTURA -->
+    <section id="cobertura">
+      <div class="container">
+        <div class="section-label">Formatos de Cobertura</div>
+        <h2 class="section-title">Cada evento tem o <span class="serif-italic">seu</span> olhar.</h2>
+        <p class="section-desc">
+          Direção adaptada a cada modalidade para equilibrar registro documental, energia de prova e estética de marca.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tipo de Evento</th>
+                <th>Foco das Fotos</th>
+                <th>Foco dos Vídeos</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Wellness</td>
+                <td>Aulas coletivas, meditação, yoga, ambiente</td>
+                <td>Clima do evento, experiências sensoriais</td>
+              </tr>
+              <tr>
+                <td>Recovery</td>
+                <td>Banho de gelo, crioterapia, sauna, mobilidade</td>
+                <td>Reação no gelo, protocolos de recovery</td>
+              </tr>
+              <tr>
+                <td>Treinos</td>
+                <td>Aulões, desafios, WODs, treinos coletivos</td>
+                <td>Execução de movimentos, PRs, desafios</td>
+              </tr>
+              <tr>
+                <td>Luta</td>
+                <td>Seminários, graduações, competições, pódio</td>
+                <td>Lutas completas, finalizações, entrega de faixas</td>
+              </tr>
+              <tr>
+                <td>Lifestyle</td>
+                <td>Comunidade, convidados, ativações de marca</td>
+                <td>Depoimentos, bastidores, networking</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPAÇOS / CASES -->
+    <section id="cases">
+      <div class="container">
+        <div class="section-label">Espaços & Comunidades</div>
+        <h2 class="section-title">Referências do <span class="serif-italic">território.</span></h2>
+        <p class="section-desc">
+          Fichas com textos em níveis (Curto, Médio e Longo) e grades de fotos prontas para compor o portfólio e a operação de cobertura.
+        </p>
+
+        <div class="case-stack">
+          <!-- 1. CROSSLIFT BLACKSHEEP -->
+          <div class="case-card">
+            <div class="case-top">
+              <div>
+                <span class="case-tag">Performance & Treino</span>
+                <h3>Crosslift BlackSheep</h3>
+                <p class="serif-italic" style="font-size:1.1rem;color:var(--ink-muted);">Força, intensidade e cultura de treino.</p>
+              </div>
+              <a href="https://www.instagram.com/crossliftblacksheep/" target="_blank" class="btn-secondary">Instagram ↗</a>
+            </div>
+
+            <div class="case-meta-grid">
+              <div class="meta-box"><small>Foco</small><strong>Força, condicionamento e treinos</strong></div>
+              <div class="meta-box"><small>Território</small><strong>Performance & Hyrox</strong></div>
+              <div class="meta-box"><small>Instagram</small><strong>@crossliftblacksheep</strong></div>
+            </div>
+
+            <div class="case-body-grid" style="margin-top:20px;">
+              <div>
+                <div class="tabs-bar">
+                  <button type="button" class="tab-btn active" onclick="switchTab(this, 'b-curto')">Curto</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'b-medio')">Médio</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'b-longo')">Longo</button>
+                </div>
+                <div id="b-curto" class="copy-panel active">
+                  Espaço de treino focado em força, condicionamento físico e intensidade coletiva.
+                </div>
+                <div id="b-medio" class="copy-panel">
+                  A Crosslift BlackSheep reúne treinos de alta exigência, execução técnica e energia de comunidade para quem busca evolução real em força e condicionamento.
+                </div>
+                <div id="b-longo" class="copy-panel">
+                  Com foco em treino intenso, movimento e superação coletiva, a Crosslift BlackSheep oferece cenários fortes para capturar esforço real, ritmo de prova e identidade esportiva.
+                </div>
+
+                <ul class="checklist">
+                  <li>Treinos de força, condicionamento e alta intensidade</li>
+                  <li>Registros de movimento, técnica e comunidade</li>
+                  <li>Alinhamento direto com o nicho de performance e Hyrox</li>
+                </ul>
+
+                <div class="vertice-note">
+                  <strong>Cobertura Vértice aqui</strong>
+                  Sequências de treino, desafios, PRs e cortes dinâmicos prontos para Reels e posicionamento de marca.
+                </div>
+              </div>
+
+              <div class="media-drop-grid">
+                <div class="media-slot"><img src="blacksheep1.PNG" alt="BlackSheep foto 1" /></div>
+                <div class="media-slot"><img src="blacksheep2.JPG" alt="BlackSheep foto 2" /></div>
+                <div class="media-slot"><img src="blacksheep3.JPG" alt="BlackSheep foto 3" /></div>
+                <div class="media-slot"><img src="blacksheep4.JPG" alt="BlackSheep foto 4" /></div>
+                <div class="media-slot"><img src="blacksheep5.JPG" alt="BlackSheep foto 5" /></div>
+                <div class="media-slot"><img src="blacksheep6.JPG" alt="BlackSheep foto 6" /></div>
+                <div class="media-slot"><img src="blacksheep7.JPG" alt="BlackSheep foto 7" /></div>
+                <div class="media-slot"><img src="blacksheep8.JPG" alt="BlackSheep foto 8" /></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. SOLDIERS JIU-JITSU -->
+          <div class="case-card">
+            <div class="case-top">
+              <div>
+                <span class="case-tag">Jiu-Jitsu</span>
+                <h3>Soldiers Jiu-Jitsu</h3>
+                <p class="serif-italic" style="font-size:1.1rem;color:var(--ink-muted);">O ferro afia o ferro.</p>
+              </div>
+              <a href="https://www.instagram.com/soldiers_jj/" target="_blank" class="btn-secondary">Instagram ↗</a>
+            </div>
+
+            <div class="case-meta-grid">
+              <div class="meta-box"><small>Local</small><strong>Vila Olímpia · São Paulo</strong></div>
+              <div class="meta-box"><small>Fundadores</small><strong>Alex e Eric Munis</strong></div>
+              <div class="meta-box"><small>Instagram</small><strong>@soldiers_jj</strong></div>
+            </div>
+
+            <div class="case-body-grid" style="margin-top:20px;">
+              <div>
+                <div class="tabs-bar">
+                  <button type="button" class="tab-btn active" onclick="switchTab(this, 's-curto')">Curto</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 's-medio')">Médio</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 's-longo')">Longo</button>
+                </div>
+                <div id="s-curto" class="copy-panel active">
+                  Academia de Jiu-Jitsu na Vila Olímpia, em São Paulo, focada em disciplina, técnica, superação e comunidade.
+                </div>
+                <div id="s-medio" class="copy-panel">
+                  Fundada pelos irmãos Alex e Eric Munis, a Soldiers Jiu-Jitsu é uma academia na Vila Olímpia, em São Paulo, que forma atletas e pessoas a partir de valores claros: disciplina, técnica, superação, fé, propósito e comunidade. O lema resume o espírito do tatame: “o ferro afia o ferro”.
+                </div>
+                <div id="s-longo" class="copy-panel">
+                  Fundada pelos irmãos Alex e Eric Munis na Vila Olímpia, em São Paulo, a Soldiers Jiu-Jitsu reúne treinos, competições, graduações e projeto social com atletas de base, sustentados pela cultura do tatame e pela máxima “o ferro afia o ferro”.
+                </div>
+
+                <ul class="checklist">
+                  <li>Valores: disciplina, técnica, superação, fé, propósito e comunidade</li>
+                  <li>Lema: “o ferro afia o ferro”</li>
+                  <li>Treinos, competições e graduações</li>
+                  <li>Projeto social com atletas de base</li>
+                </ul>
+
+                <div class="vertice-note">
+                  <strong>Cobertura Vértice aqui</strong>
+                  Registro de treinos, competições, graduações e vídeos sob demanda de lutas ou momentos marcantes no tatame.
+                </div>
+              </div>
+
+              <div class="media-drop-grid-6">
+                <div class="media-slot">+ adicionar ou colar foto 1</div>
+                <div class="media-slot">+ adicionar ou colar foto 2</div>
+                <div class="media-slot">+ adicionar ou colar foto 3</div>
+                <div class="media-slot">+ adicionar ou colar foto 4</div>
+                <div class="media-slot">+ adicionar ou colar foto 5</div>
+                <div class="media-slot">+ adicionar ou colar foto 6</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. KONTRAST -->
+          <div class="case-card">
+            <div class="case-top">
+              <div>
+                <span class="case-tag">Social Wellness Club</span>
+                <h3>Kontrast</h3>
+                <p class="serif-italic" style="font-size:1.1rem;color:var(--ink-muted);">Um terceiro lugar para aqueles que fazem coisas difíceis, juntos.</p>
+              </div>
+              <a href="https://www.instagram.com/kontrast.club/" target="_blank" class="btn-secondary">Instagram ↗</a>
+            </div>
+
+            <div class="case-meta-grid">
+              <div class="meta-box"><small>Endereço</small><strong>Av. Rebouças, 2581 · Pinheiros, SP</strong></div>
+              <div class="meta-box"><small>Experiência</small><strong>Sauna, gelo e respiração</strong></div>
+              <div class="meta-box"><small>Instagram</small><strong>@kontrast.club</strong></div>
+            </div>
+
+            <div class="case-body-grid" style="margin-top:20px;">
+              <div>
+                <div class="tabs-bar">
+                  <button type="button" class="tab-btn active" onclick="switchTab(this, 'k-curto')">Curto</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'k-medio')">Médio</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'k-longo')">Longo</button>
+                </div>
+                <div id="k-curto" class="copy-panel active">
+                  Clube de contraste térmico em Pinheiros, SP, com sauna, banho de gelo, respiração guiada e eventos de comunidade.
+                </div>
+                <div id="k-medio" class="copy-panel">
+                  A Kontrast é um clube de bem-estar social em São Paulo que transforma o contraste entre calor e frio em ritual. Sauna, gelo e respiração guiada se combinam com aulas especiais (mobilidade, yoga, theta) e eventos de comunidade, em um espaço pensado para quem quer viver mais e melhor — e fazer isso acompanhado.
+                </div>
+                <div id="k-longo" class="copy-panel">
+                  Localizada na Av. Rebouças, 2581, em Pinheiros (SP), a Kontrast une sauna rituals, contraste quente/frio, respiração guiada, aulas especiais e encontros de comunidade e marcas em torno do recovery.
+                </div>
+
+                <ul class="checklist">
+                  <li>Sauna Rituals e contraste quente/frio</li>
+                  <li>Respiração guiada e aulas especiais</li>
+                  <li>Membresia, Brands & Teams (corporativo) e eventos</li>
+                </ul>
+
+                <div class="vertice-note">
+                  <strong>Cobertura Vértice aqui</strong>
+                  Cobertura de rituais de contraste térmico, imersões no gelo, sessões de respiração e ativações no clube.
+                </div>
+              </div>
+
+              <div class="media-drop-grid-6">
+                <div class="media-slot"><img src="kontrast.jpg" alt="Kontrast foto 1" /></div>
+                <div class="media-slot"><img src="kontrast2.jpg" alt="Kontrast foto 2" /></div>
+                <div class="media-slot"><img src="kontrast3.jpg" alt="Kontrast foto 3" /></div>
+                <div class="media-slot"><img src="kontrast4.jpg" alt="Kontrast foto 4" /></div>
+                <div class="media-slot"><img src="kontrast5.jpg" alt="Kontrast foto 5" /></div>
+                <div class="media-slot"><img src="kontrast6.jpg" alt="Kontrast foto 6" /></div>
+                <div class="media-slot"><img src="kontrast7.jpg" alt="Kontrast foto 7" /></div>
+                <div class="media-slot"><img src="kontrast10.jpg" alt="Kontrast foto 10" /></div>
+                <div class="media-slot"><img src="kontrast11.jpg" alt="Kontrast foto 11" /></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. MAHAPLAY -->
+          <div class="case-card">
+            <div class="case-top">
+              <div>
+                <span class="case-tag">Assessoria de Treino</span>
+                <h3>MahaPlay</h3>
+                <p class="serif-italic" style="font-size:1.1rem;color:var(--ink-muted);">Treino · Comunidade · Experiências</p>
+              </div>
+              <a href="https://www.instagram.com/maha.play/" target="_blank" class="btn-secondary">Instagram ↗</a>
+            </div>
+
+            <div class="case-meta-grid">
+              <div class="meta-box"><small>Base</small><strong>Parque Ibirapuera · São Paulo</strong></div>
+              <div class="meta-box"><small>Formato</small><strong>Aulões ao ar livre e viagens</strong></div>
+              <div class="meta-box"><small>Instagram</small><strong>@maha.play</strong></div>
+            </div>
+
+            <div class="case-body-grid" style="margin-top:20px;">
+              <div>
+                <div class="tabs-bar">
+                  <button type="button" class="tab-btn active" onclick="switchTab(this, 'm-curto')">Curto</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'm-medio')">Médio</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'm-longo')">Longo</button>
+                </div>
+                <div id="m-curto" class="copy-panel active">
+                  Comunidade de treino ao ar livre em São Paulo com aulões temáticos, parcerias com marcas e viagens de experiência.
+                </div>
+                <div id="m-medio" class="copy-panel">
+                  A MahaPlay reúne uma comunidade que treina ao ar livre no Parque Ibirapuera, em São Paulo. Além dos treinos, promove aulões temáticos em parceria com marcas e viagens de experiência — sempre com a proposta de viver o esporte junto.
+                </div>
+                <div id="m-longo" class="copy-panel">
+                  Com base no Parque Ibirapuera, em São Paulo, a MahaPlay conecta treinos ao ar livre, aulões temáticos com marcas e experiências de viagem, movimentando uma comunidade engajada em torno do esporte e da convivência.
+                </div>
+
+                <ul class="checklist">
+                  <li>Aulões temáticos em parceria com marcas e experiências</li>
+                  <li>Viagens de experiência e encontros de comunidade</li>
+                  <li>Presença ativa nos treinos e eventos em São Paulo</li>
+                </ul>
+
+                <div class="vertice-note">
+                  <strong>Cobertura Vértice aqui</strong>
+                  Aulões temáticos com marcas, registros de comunidade e experiências de viagem com entrega ágil de fotos e vídeos.
+                </div>
+              </div>
+
+              <div class="media-drop-grid-6">
+                <div class="media-slot">+ adicionar ou colar foto 1</div>
+                <div class="media-slot">+ adicionar ou colar foto 2</div>
+                <div class="media-slot">+ adicionar ou colar foto 3</div>
+                <div class="media-slot">+ adicionar ou colar foto 4</div>
+                <div class="media-slot">+ adicionar ou colar foto 5</div>
+                <div class="media-slot">+ adicionar ou colar foto 6</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. JUISTREET -->
+          <div class="case-card">
+            <div class="case-top">
+              <div>
+                <span class="case-tag">Healthy Fast Food</span>
+                <h3>Juistreet</h3>
+                <p class="serif-italic" style="font-size:1.1rem;color:var(--ink-muted);">Do litoral de Santa Catarina para o Brasil, com o espírito do surfe.</p>
+              </div>
+            </div>
+
+            <div class="case-meta-grid">
+              <div class="meta-box"><small>Origem</small><strong>Litoral de Santa Catarina</strong></div>
+              <div class="meta-box"><small>Rede</small><strong>40+ unidades franqueadas</strong></div>
+              <div class="meta-box"><small>Faturamento 2025</small><strong>R$ 65 milhões</strong></div>
+            </div>
+
+            <div class="case-body-grid" style="margin-top:20px;">
+              <div>
+                <div class="tabs-bar">
+                  <button type="button" class="tab-btn active" onclick="switchTab(this, 'j-curto')">Curto</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'j-medio')">Médio</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'j-longo')">Longo</button>
+                </div>
+                <div id="j-curto" class="copy-panel active">
+                  Rede de healthy fast food nascida no litoral de Santa Catarina com mais de 40 unidades e DNA de praia, surfe e bem-estar.
+                </div>
+                <div id="j-medio" class="copy-panel">
+                  Nascida no litoral de Santa Catarina e inspirada no lifestyle australiano, a Juistreet é uma rede de healthy fast food com mais de 40 unidades franqueadas. A marca combina alimentação, comportamento e pertencimento: o suco vira parte da rotina, do autocuidado e de uma identidade urbana ligada ao bem-estar.
+                </div>
+                <div id="j-longo" class="copy-panel">
+                  Do litoral de Santa Catarina para todo o Brasil, a Juistreet une healthy fast food, cultura do surfe, apoio a atletas e uma identidade urbana conectada ao autocuidado e ao movimento diário.
+                </div>
+
+                <ul class="checklist">
+                  <li>Healthy fast food com DNA de praia e surfe</li>
+                  <li>40+ unidades e expansão nacional</li>
+                  <li>Apoio ao surfe: Alejo Muniz e Valentina Zanoni</li>
+                  <li>Flagship na Praia Brava (Itajaí/SC)</li>
+                </ul>
+
+                <div class="vertice-note">
+                  <strong>Cobertura Vértice aqui</strong>
+                  Ativações de lifestyle, rotina de autocuidado, comunidade e experiências ligadas à cultura de praia e surfe.
+                </div>
+              </div>
+
+              <div class="media-drop-grid-6">
+                <div class="media-slot">+ adicionar ou colar foto 1</div>
+                <div class="media-slot">+ adicionar ou colar foto 2</div>
+                <div class="media-slot">+ adicionar ou colar foto 3</div>
+                <div class="media-slot">+ adicionar ou colar foto 4</div>
+                <div class="media-slot">+ adicionar ou colar foto 5</div>
+                <div class="media-slot">+ adicionar ou colar foto 6</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. COMPLEXO JUISTREET -->
+          <div class="case-card">
+            <div class="case-top">
+              <div>
+                <span class="case-tag">Flagship · Praia Brava/SC</span>
+                <h3>Complexo Juistreet</h3>
+                <p class="serif-italic" style="font-size:1.1rem;color:var(--ink-muted);">O universo Juistreet na beira da praia.</p>
+              </div>
+              <a href="https://www.instagram.com/juistreetcplx/" target="_blank" class="btn-secondary">Instagram ↗</a>
+            </div>
+
+            <div class="case-meta-grid">
+              <div class="meta-box"><small>Local</small><strong>Praia Brava · Itajaí/SC</strong></div>
+              <div class="meta-box"><small>Instagram</small><strong>@juistreetcplx</strong></div>
+              <div class="meta-box"><small>Conceito</small><strong>Flagship + lifestyle</strong></div>
+            </div>
+
+            <div class="case-body-grid" style="margin-top:20px;">
+              <div>
+                <div class="tabs-bar">
+                  <button type="button" class="tab-btn active" onclick="switchTab(this, 'cj-curto')">Curto</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'cj-medio')">Médio</button>
+                  <button type="button" class="tab-btn" onclick="switchTab(this, 'cj-longo')">Longo</button>
+                </div>
+                <div id="cj-curto" class="copy-panel active">
+                  Vitrine do lifestyle Juistreet na Praia Brava, em Itajaí (SC), reunindo alimentação saudável, surfe e encontros à beira-mar.
+                </div>
+                <div id="cj-medio" class="copy-panel">
+                  Na Praia Brava, em Itajaí (SC), o Complexo Juistreet é o espaço que traduz o universo da marca — alimentação saudável, surfe e comunidade — em uma experiência física à beira-mar. É a vitrine do lifestyle Juistreet.
+                </div>
+                <div id="cj-longo" class="copy-panel">
+                  Situado na Praia Brava (Itajaí/SC), o Complexo Juistreet integra gastronomia saudável, aulas ao ar livre, cultura do surfe e encontros de comunidade à beira-mar, funcionando como hub físico de experiências da marca.
+                </div>
+
+                <ul class="checklist">
+                  <li>Praia Brava, um dos endereços mais desejados do litoral catarinense</li>
+                  <li>Experiência da marca em formato físico</li>
+                  <li>Conexão com surfe e vida ao ar livre</li>
+                  <li>Encontros de comunidade à beira-mar</li>
+                </ul>
+
+                <div class="vertice-note">
+                  <strong>Cobertura Vértice aqui</strong>
+                  Eventos à beira-mar, encontros de comunidade e lifestyle de praia, com fotos e vídeos para os frequentadores e para a marca.
+                </div>
+              </div>
+
+              <div class="media-drop-grid-6">
+                <div class="media-slot">+ adicionar ou colar foto 1</div>
+                <div class="media-slot">+ adicionar ou colar foto 2</div>
+                <div class="media-slot">+ adicionar ou colar foto 3</div>
+                <div class="media-slot">+ adicionar ou colar foto 4</div>
+                <div class="media-slot">+ adicionar ou colar foto 5</div>
+                <div class="media-slot">+ adicionar ou colar foto 6</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" style="border-bottom:none;">
+      <div class="container">
+        <div class="cta-box">
+          <img
+            src="Logo%20Minimalista%20V%C3%A9rtice%20Produ%C3%A7%C3%A3o.png"
+            alt="Logo Vértice Produção"
+            class="cta-logo-img"
+            onerror="this.style.display='none'"
+          />
+          <div class="section-label">Vamos conversar</div>
+          <h2>Pronta para dar direção visual ao seu projeto.</h2>
+          <p>
+            Fale diretamente com a Vértice Produção para alinhar produções, coberturas de eventos, treinos, recovery ou parcerias em São Paulo e região.
+          </p>
+          <div class="contact-links">
+            <a href="https://wa.me/5512992318774?text=Oi%20Camila!%20Vi%20o%20media%20kit%20da%20V%C3%A9rtice%20Produ%C3%A7%C3%A3o%20e%20queria%20conversar%20sobre%20produ%C3%A7%C3%A3o." target="_blank" class="btn-primary">
+              WhatsApp · (12) 99231-8774
+            </a>
+            <a href="mailto:contato.verticeproducacao@gmail.com" class="btn-secondary">
+              contato.verticeproducacao@gmail.com
+            </a>
+            <a href="https://www.instagram.com/contato.verticeproducao/" target="_blank" class="btn-secondary">
+              Instagram @contato.verticeproducao
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 VÉRTICE PRODUÇÃO — Imagem. Movimento. Identidade. · Onde ideias encontram direção.
+    </div>
+  </footer>
+
+  <script>
+    function switchTab(btn, targetId) {
+      const parentCard = btn.closest('.case-body-grid');
+      parentCard.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      parentCard.querySelectorAll('.copy-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(targetId).classList.add('active');
+    }
+  </script>
+</body>
+</html>
